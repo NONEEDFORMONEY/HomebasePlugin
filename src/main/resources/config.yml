@@ -1,0 +1,41 @@
+modules:
+  homes: true
+  kits: true
+  build-tools: true
+  bots: true
+homes:
+  max-per-player: 3
+kits:
+  require-permission: false
+build-tools:
+  max-blocks: 4096
+bots:
+  max-per-player: 8
+  damage:
+    easy: 0.6
+    normal: 1.0
+    hard: 1.4
+    slayer: 1.8
+modes:
+  strength:
+    enabled: false
+    min: -3
+    max: 5
+    kill-gain: 1
+    death-loss: 1
+  bliss:
+    enabled: false
+    energy:
+      max: 100
+      kill-gain: 10
+      death-loss: 10
+      power-cost: 50
+      power-duration-seconds: 10
+  unstable:
+    enabled: false
+    cooldown-seconds: 30
+    range: 48
+    damage: 8.0
+  glitch:
+    enabled: false
+    effects-duration-seconds: 10

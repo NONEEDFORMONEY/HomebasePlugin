@@ -1,0 +1,45 @@
+name: Homebase
+version: 1.0.0
+main: com.kodari.homebase.HomebasePlugin
+api-version: '1.21'
+author: Kodari
+description: A modular Homebase-inspired plugin with homes, kits, build tools, combat bots, and SMP modes.
+commands:
+  hb:
+    description: Opens Homebase controls and build tools.
+    usage: /hb [modes|search <feature>|wand|set|replace|walls|outline|hollow|copy|paste|undo]
+    permission: homebase.admin
+  home:
+    description: Teleports to a saved home.
+    usage: /home [name]
+  sethome:
+    description: Saves a home at your location.
+    usage: /sethome [name]
+  delhome:
+    description: Deletes one of your homes.
+    usage: /delhome [name]
+  homes:
+    description: Lists your saved homes.
+  kit:
+    description: Views or claims a kit.
+    usage: /kit [name|create|delete|rules]
+  bot:
+    description: Spawns and manages Homebase combat bots.
+    usage: /bot [spawn|list|target|stop|resume|remove]
+    permission: homebase.bot
+  smp:
+    description: Uses Homebase SMP mode abilities and stats.
+    usage: /smp [stats|gem <name>|power|rod|glitches|modes]
+permissions:
+  homebase.admin:
+    description: Accesses the Homebase control panel and administrative tools.
+    default: op
+  homebase.build:
+    description: Uses Homebase build tools.
+    default: op
+  homebase.kit.admin:
+    description: Creates, deletes, and configures kits.
+    default: op
+  homebase.bot:
+    description: Spawns and manages Homebase combat bots.
+    default: op
